@@ -6,7 +6,7 @@ Pour communiquer autour de HARP et de manière plus spécifique pour la PyconFR,
 
 # Avant de commencer ...
 
-Pour démarrer, il est conseiller de lire le [Guide de démarrage (en)](https://docs.harp-proxy.net/en/latest/start/index.html).
+Pour démarrer, il est conseiller de lire le [guide de démarrage (en)](https://docs.harp-proxy.net/en/latest/start/index.html).
 
 Un grand nombre d'informations relatives à l'architecture du projet et la manière d'y contribuer sont disponibles dans le [guide du contributeur (en)](https://docs.harp-proxy.net/en/latest/contribute/index.html).
 
