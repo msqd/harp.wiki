@@ -10,7 +10,7 @@ Pour démarrer, il est conseiller de lire le [https://docs.harp-proxy.net/en/lat
 
 Un grand nombre d'informations relatives à l'architecture du projet et la manière d'y contribuer sont disponibles dans le [guide du contributeur (en)](https://docs.harp-proxy.net/en/latest/contribute/index.html).
 
-# Et maintenant, quoi faire ?
+# Et maintenant, que faire ?
 
 Il y a beaucoup de sujets que vous pouvez prendre en charge, quelque soit votre expérience.
 
