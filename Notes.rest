@@ -56,3 +56,6 @@ audited by default, adds security
 rgpd : need a way to anonymize payloads
 
 réversibilité des données, réversibilité du code
+
+
+https://diataxis.fr/
