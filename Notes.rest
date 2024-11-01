@@ -66,5 +66,5 @@ https://diataxis.fr/
 diagramming
 ===========
 
-https://github.com/shubhamgrg04/awesome-diagramming
-https://softwarediagrams.com/
+* https://github.com/shubhamgrg04/awesome-diagramming
+* https://softwarediagrams.com/
