@@ -1,18 +1,26 @@
-Bienvenue ! Cette page regroupe toutes les informations nécessaires pour [les sprints de la PyconFR 2024](https://www.pycon.fr/2024/fr/talks/sprint.html#talk-T8GSNN).
+# Atelier
 
-# Comment communiquer ?
+## Comment communiquer ?
 
 💬 Pour communiquer autour de HARP et de manière plus spécifique pour la PyconFR, [nous avons créé un serveur Discord et un canal #pycon-fr](https://discord.gg/eDx6GwXG).
 
-# Comment installer le projet ?
+# Sprint
+
+Toutes les informations nécessaires pour [les sprints de la PyconFR 2024](https://www.pycon.fr/2024/fr/talks/sprint.html#talk-T8GSNN).
+
+## Comment communiquer ?
+
+💬 Pour communiquer autour de HARP et de manière plus spécifique pour la PyconFR, [nous avons créé un serveur Discord et un canal #pycon-fr](https://discord.gg/eDx6GwXG).
+
+## Comment installer le projet ?
 
 👩🏽‍💻 Pour installer HARP de manière à pouvoir contribuer, suivre le [guide du contributeur (en)](https://docs.harp-proxy.net/en/latest/contribute/introduction.html).
 
-# Un peu de documentation ...
+## Un peu de documentation ...
 
 ℹ Pour démarrer, il est conseiller de lire le [guide de démarrage (en)](https://docs.harp-proxy.net/en/latest/start/index.html). Un grand nombre d'informations relatives à l'architecture du projet et la manière d'y contribuer sont présentes.
 
-# Et maintenant, que faire ?
+## Et maintenant, que faire ?
 
 Il y a beaucoup de sujets abordables, quelque soit votre expérience:
 
