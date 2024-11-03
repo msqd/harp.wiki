@@ -4,6 +4,13 @@
 
 💬 Pour communiquer autour de HARP et de manière plus spécifique pour la PyconFR, [nous avons créé un serveur Discord et un canal #pycon-fr](https://discord.gg/eDx6GwXG).
 
+## Liens
+
+* https://docs.harp-proxy.net/en/latest/start/python.html
+* https://docs.harp-proxy.net/en/latest/start/docker.html
+* https://github.com/msqd/harp-examples
+* https://docs.harp-proxy.net/en/latest/develop/quick-start.html
+
 # Sprint
 
 Toutes les informations nécessaires pour [les sprints de la PyconFR 2024](https://www.pycon.fr/2024/fr/talks/sprint.html#talk-T8GSNN).
